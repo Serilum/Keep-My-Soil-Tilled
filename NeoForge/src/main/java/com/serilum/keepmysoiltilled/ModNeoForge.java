@@ -1,7 +1,7 @@
 package com.serilum.keepmysoiltilled;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.keepmysoiltilled.neoforge.events.NeoForgeStemBlockHarvestEvent;
 import com.serilum.keepmysoiltilled.util.Reference;
 import net.neoforged.neoforge.common.NeoForge;

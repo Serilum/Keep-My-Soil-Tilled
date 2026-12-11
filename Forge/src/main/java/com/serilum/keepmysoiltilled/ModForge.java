@@ -1,7 +1,7 @@
 package com.serilum.keepmysoiltilled;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.keepmysoiltilled.forge.events.ForgeStemBlockHarvestEvent;
 import com.serilum.keepmysoiltilled.util.Reference;
 import net.minecraftforge.eventbus.api.bus.BusGroup;
